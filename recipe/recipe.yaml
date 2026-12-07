@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyRingGW
-  version: "2.11.2"
+  version: "2.12.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | lower }}-${{ version }}.tar.gz
-  sha256: 9bfc54f0ffb954491050074b19d56acad7f8627302226b15b0c75048ab9b1bee
+  sha256: b1b4bf2de8f87f6221f5c424f36c2b97b37c5ff2d57d896bd7abcfeec4f7f680
 
 build:
   number: 0
