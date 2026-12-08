@@ -17,7 +17,10 @@ build:
   python:
     entry_points:
       - pyRing = pyRing.pyRing:main
-  script: ${{ PYTHON }} -m pip install . -vv
+  script:
+    # the sdist ships C files cythonized against a newer numpy; regenerate them
+    - rm -f pyRing/*.c
+    - ${{ PYTHON }} -m pip install . -vv
   skip:
     - win
     - match(python, ">=3.14")
