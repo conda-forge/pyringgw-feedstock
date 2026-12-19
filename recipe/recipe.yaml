@@ -29,6 +29,8 @@ build:
     - ${{ PYTHON }} -m pip install . -vv
   skip:
     - win
+    # python-lalinference and python-lalsimulation lack CPython 3.15 builds on linux-ppc64le.
+    - target_platform == "linux-ppc64le" and match(python, "3.15.*")
 
 requirements:
   build:
